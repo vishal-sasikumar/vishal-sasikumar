@@ -46,6 +46,8 @@ Suction cup + gripper pick-and-place with full forward/reverse pass. `Python` `p
 **🎮 [Autonomous Tic-Tac-Toe Robot](https://github.com/vishal-sasikumar/dobot-tictactoe-minimax)**<br>
 Minimax AI computes optimal moves, and the Dobot physically draws symbols on paper. `Python` `Minimax` `computer-vision`
 
+## Education
+
 - **MS Robotics & Autonomous Systems (AI Track)** · Arizona State University · 2025–2027
 - **BTech Computer Science** · SRM Institute of Science and Technology · 2021–2025 · CGPA 8.51
 
@@ -64,3 +66,4 @@ Minimax AI computes optimal moves, and the Dobot physically draws symbols on pap
 [LinkedIn](https://linkedin.com/in/vishalsasikumar) · [Email](mailto:vishal772574@gmail.com) · [Portfolio](https://vishal-sasikumar.vercel.app)
 
 📍 Tempe, AZ · Open to 2027 internships & New Grad roles · F-1 · CPT/OPT eligible
+
