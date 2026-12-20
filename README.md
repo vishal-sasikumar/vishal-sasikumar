@@ -42,10 +42,9 @@ Geometric forward/inverse kinematics for Dobot Magician Lite, URDF simulation, s
 
 **📦 [Pick & Place Automation](https://github.com/vishal-sasikumar/dobot-pick-and-place)**<br>
 Suction cup + gripper pick-and-place with full forward/reverse pass. `Python` `pydobot`
+
 **🎮 [Autonomous Tic-Tac-Toe Robot](https://github.com/vishal-sasikumar/dobot-tictactoe-minimax)**<br>
 Minimax AI computes optimal moves, and the Dobot physically draws symbols on paper. `Python` `Minimax` `computer-vision`
-
-## Education
 
 - **MS Robotics & Autonomous Systems (AI Track)** · Arizona State University · 2025–2027
 - **BTech Computer Science** · SRM Institute of Science and Technology · 2021–2025 · CGPA 8.51
