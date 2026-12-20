@@ -19,31 +19,31 @@ I build robot simulation pipelines and intelligent manipulation systems at the i
 
 ## Featured Projects
 
-**🏭 [Autonomous Warehouse Robot](https://github.com/vishal-sasikumar/warehouse-robot-sim) — SLAM, Sensor Fusion & Navigation**
+**🏭 [Autonomous Warehouse Robot](https://github.com/vishal-sasikumar/warehouse-robot-sim) — SLAM, Sensor Fusion & Navigation**<br>
 TurtleBot3 maps a 14×10 m Gazebo warehouse with Cartographer SLAM, localizes with AMCL, and autonomously visits shelf locations with Nav2 (5/5 goals). EKF fusion of wheel odometry + IMU cut heading drift from 21° → ~0°. `ROS2` `Gazebo` `Nav2` `SLAM` `EKF` `Python`
 
-**🤝 [Squeeze-Through Explorer](https://github.com/vishal-sasikumar/Squeeze-through-explorer) — Multi-Robot Formation Control**
+**🤝 [Squeeze-Through Explorer](https://github.com/vishal-sasikumar/Squeeze-through-explorer) — Multi-Robot Formation Control**<br>
 Team project with Harish Anand (ASU MAE 598). A 5-robot team switches between a spread formation and a single-file line using a noisy width measurement and a hysteresis rule. 0 wall violations vs 515 for a fixed spread formation in the Robotarium simulator. `Python` `Robotarium` `NumPy` `SciPy`
 
-**🤖 [Denso VS050 — Dual Quaternion Kinematics](https://github.com/vishal-sasikumar/denso-vs050-digital-twin)**
+**🤖 [Denso VS050 — Dual Quaternion Kinematics](https://github.com/vishal-sasikumar/denso-vs050-digital-twin)**<br>
 6-DOF robot simulation using DQ Robotics: dual quaternion FK, constrained QP motion control with plane and sphere constraints, workspace analysis. `MATLAB` `DQ Robotics` `digital-twin`
 
-**🧠 [LLM-Driven Robot Manipulation](https://github.com/vishal-sasikumar/llm-robot-manipulation)**
+**🧠 [LLM-Driven Robot Manipulation](https://github.com/vishal-sasikumar/llm-robot-manipulation)**<br>
 Gemini 2.5 Flash controls a Dobot arm through 16 specialized tools, with RANSAC affine calibration and HSV object detection. `Python` `Gemini` `OpenCV` `agentic-AI`
 
-**👁️ [YOLO Object Detection + Palletizing](https://github.com/vishal-sasikumar/dobot-yolo-palletizing)**
+**👁️ [YOLO Object Detection + Palletizing](https://github.com/vishal-sasikumar/dobot-yolo-palletizing)**<br>
 A pretrained YOLOv8 model classifies food vs vehicle in real time, and a Dobot sorts the objects into pallets autonomously. `Python` `YOLOv8` `OpenCV`
 
-**🗺️ [Robot Task Planning with PDDL](https://github.com/vishal-sasikumar/ai-robot-planning-pddl)**
+**🗺️ [Robot Task Planning with PDDL](https://github.com/vishal-sasikumar/ai-robot-planning-pddl)**<br>
 PDDL task planning with the Fast Downward planner for BookWorld and CafeWorld robot domains. `PDDL` `STRIPS` `Python`
 
-**📐 [FK/IK + Workspace Analysis](https://github.com/vishal-sasikumar/dobot-kinematics-matlab)**
+**📐 [FK/IK + Workspace Analysis](https://github.com/vishal-sasikumar/dobot-kinematics-matlab)**<br>
 Geometric forward/inverse kinematics for Dobot Magician Lite, URDF simulation, spherical workspace sweep. `MATLAB` `Robotics Toolbox` `URDF`
 
-**📦 [Pick & Place Automation](https://github.com/vishal-sasikumar/ros2-dobot-pick-and-place)**
+**📦 [Pick & Place Automation](https://github.com/vishal-sasikumar/ros2-dobot-pick-and-place)**<br>
 Suction cup + gripper pick-and-place with full forward/reverse pass. `Python` `pydobot`
 
-**🎮 [Autonomous Tic-Tac-Toe Robot](https://github.com/vishal-sasikumar/dobot-tictactoe-minimax)**
+**🎮 [Autonomous Tic-Tac-Toe Robot](https://github.com/vishal-sasikumar/dobot-tictactoe-minimax)**<br>
 Minimax AI computes optimal moves, and the Dobot physically draws symbols on paper. `Python` `Minimax` `computer-vision`
 
 ## Education
