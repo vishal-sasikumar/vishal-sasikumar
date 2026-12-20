@@ -40,9 +40,8 @@ PDDL task planning with the Fast Downward planner for BookWorld and CafeWorld ro
 **📐 [FK/IK + Workspace Analysis](https://github.com/vishal-sasikumar/dobot-kinematics-matlab)**<br>
 Geometric forward/inverse kinematics for Dobot Magician Lite, URDF simulation, spherical workspace sweep. `MATLAB` `Robotics Toolbox` `URDF`
 
-**📦 [Pick & Place Automation](https://github.com/vishal-sasikumar/ros2-dobot-pick-and-place)**<br>
+**📦 [Pick & Place Automation](https://github.com/vishal-sasikumar/dobot-pick-and-place)**<br>
 Suction cup + gripper pick-and-place with full forward/reverse pass. `Python` `pydobot`
-
 **🎮 [Autonomous Tic-Tac-Toe Robot](https://github.com/vishal-sasikumar/dobot-tictactoe-minimax)**<br>
 Minimax AI computes optimal moves, and the Dobot physically draws symbols on paper. `Python` `Minimax` `computer-vision`
 
