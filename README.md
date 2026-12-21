@@ -15,12 +15,15 @@ I build robot simulation pipelines and intelligent manipulation systems at the i
 | AI & Perception | YOLOv8 · OpenCV · PyTorch · TensorFlow · CNNs · GANs |
 | LLM & Agents | Gemini 2.5 Flash · Tool-augmented LLM · Agentic AI |
 | Planning | PDDL · STRIPS · Fast Downward · A* · Minimax |
-| Languages & Tools | Python · MATLAB · JavaScript · HTML/CSS · Linux (Ubuntu) · Git |
+| Languages & Tools | Python · MATLAB · JavaScript · HTML/CSS · Linux (Ubuntu) · Git · pytest · GitHub Actions CI · TCP sockets |
 
 ## Featured Projects
 
 **🏭 [Autonomous Warehouse Robot](https://github.com/vishal-sasikumar/warehouse-robot-sim) — SLAM, Sensor Fusion & Navigation**<br>
 TurtleBot3 maps a 14×10 m Gazebo warehouse with Cartographer SLAM, localizes with AMCL, and autonomously visits shelf locations with Nav2 (5/5 goals). EKF fusion of wheel odometry + IMU cut heading drift from 21° → ~0°. `ROS2` `Gazebo` `Nav2` `SLAM` `EKF` `Python`
+
+**⚙️ [Equipment Controller Simulator](https://github.com/vishal-sasikumar/equipment-controller-sim) — Multithreaded Controller for a Simulated Robot**<br>
+A multithreaded Python controller for a simulated 3-axis robot, inspired by semiconductor equipment software: command queue, six-state state machine, TCP/JSON interface, fault injection with retry and structured logging. Tested on Linux and Windows in CI (simulation only). `Python` `C++17` `TCP` `pytest` `GitHub Actions`
 
 **🤝 [Squeeze-Through Explorer](https://github.com/vishal-sasikumar/Squeeze-through-explorer) — Multi-Robot Formation Control**<br>
 Team project with Harish Anand (ASU MAE 598). A 5-robot team switches between a spread formation and a single-file line using a noisy width measurement and a hysteresis rule. 0 wall violations vs 515 for a fixed spread formation in the Robotarium simulator. `Python` `Robotarium` `NumPy` `SciPy`
