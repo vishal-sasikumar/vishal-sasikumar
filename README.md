@@ -23,7 +23,8 @@ I build robot simulation pipelines and intelligent manipulation systems at the i
 TurtleBot3 maps a 14×10 m Gazebo warehouse with Cartographer SLAM, localizes with AMCL, and autonomously visits shelf locations with Nav2 (5/5 goals). EKF fusion of wheel odometry + IMU cut heading drift from 21° → ~0°. `ROS2` `Gazebo` `Nav2` `SLAM` `EKF` `Python`
 
 **⚙️ [Equipment Controller Simulator](https://github.com/vishal-sasikumar/equipment-controller-sim) — Multithreaded Controller for a Simulated Robot**<br>
-A multithreaded Python controller for a simulated 3-axis robot, inspired by semiconductor equipment software: command queue, six-state state machine, TCP/JSON interface, fault injection with retry and structured logging. Tested on Linux and Windows in CI (simulation only). `Python` `C++17` `TCP` `pytest` `GitHub Actions`
+Multithreaded Python controller for a simulated 3-axis robot, with a TCP interface, fault injection and automatic recovery. Includes a C++17 version of the driver and state machine. 153 Python and 13 C++ tests run in CI on Linux and Windows. `Python` `C++17` `TCP` `pytest` `GoogleTest` `CMake` `GitHub Actions`<br>
+<img src="https://raw.githubusercontent.com/vishal-sasikumar/equipment-controller-sim/main/docs/robot.gif" alt="Animation of the simulated 3-axis robot moving under the controller" width="480">
 
 **🤝 [Squeeze-Through Explorer](https://github.com/vishal-sasikumar/Squeeze-through-explorer) — Multi-Robot Formation Control**<br>
 Team project with Harish Anand (ASU MAE 598). A 5-robot team switches between a spread formation and a single-file line using a noisy width measurement and a hysteresis rule. 0 wall violations vs 515 for a fixed spread formation in the Robotarium simulator. `Python` `Robotarium` `NumPy` `SciPy`
