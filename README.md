@@ -11,13 +11,17 @@ I build robot simulation pipelines and intelligent manipulation systems at the i
 | Robot Simulation | ROS2 · Gazebo · DQ Robotics · MATLAB · URDF |
 | Mobile Robotics | Nav2 · Cartographer SLAM · AMCL · robot_localization (EKF) · TurtleBot3 |
 | Multi-Robot Systems | Robotarium · Formation Control · Consensus · Control Barrier Certificates |
-| Manipulation & Control | Dobot Magician Lite · Denso VS050 · Pick & Place · QP Control |
+| Manipulation & Control | MoveIt 2 · ros2_control · Dobot Magician Lite · Denso VS050 · Pick & Place · QP Control |
 | AI & Perception | YOLOv8 · OpenCV · PyTorch · TensorFlow · CNNs · GANs |
 | LLM & Agents | Gemini 2.5 Flash · Tool-augmented LLM · Agentic AI |
 | Planning | PDDL · STRIPS · Fast Downward · A* · Minimax |
-| Languages & Tools | Python · MATLAB · JavaScript · HTML/CSS · Linux (Ubuntu) · Git · pytest · GitHub Actions CI · TCP sockets |
+| Languages & Tools | Python · C++17 · MATLAB · JavaScript · HTML/CSS · Linux (Ubuntu) · Git · Docker · pytest · GoogleTest · GitHub Actions CI · TCP sockets |
 
 ## Featured Projects
+
+**🦾 [ROS 2 Manipulation Cell](https://github.com/vishal-sasikumar/ros2-manipulation-cell) — Simulated Pick-and-Place Work Cell**<br>
+A Panda arm in Gazebo picks parts and places them where a job list says. MoveIt 2 plans the motions, a C++ lifecycle node runs each pick and place as a ROS 2 action with grasp checks, a Python task manager retries only while the gripper is empty, and an operator runs the cell from a web panel. 50/50 benchmark cycles in simulation (mean 8.3 s), 72 tests and a Docker image in CI. `ROS2` `MoveIt2` `Gazebo` `C++` `Python` `Docker`<br>
+<img src="https://raw.githubusercontent.com/vishal-sasikumar/ros2-manipulation-cell/main/docs/cell_demo.gif" alt="The simulated arm moves a green part while the web panel shows its live status" width="480">
 
 **🏭 [Autonomous Warehouse Robot](https://github.com/vishal-sasikumar/warehouse-robot-sim) — SLAM, Sensor Fusion & Navigation**<br>
 TurtleBot3 maps a 14×10 m Gazebo warehouse with Cartographer SLAM, localizes with AMCL, and autonomously visits shelf locations with Nav2 (5/5 goals). EKF fusion of wheel odometry + IMU cut heading drift from 21° → ~0°. `ROS2` `Gazebo` `Nav2` `SLAM` `EKF` `Python`
